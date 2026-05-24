@@ -1,17 +1,28 @@
 # 4KM
 
-Two sides, one studio. **4km.ai** ships real-world, privacy-focused productivity tools. **4km.co** delivers agentic DevOps expertise to engineering teams.
+Two sides, one studio.
+
+- **4km.ai** — real-world, privacy-focused productivity tools
+- **4km.co** — agentic DevOps expertise for engineering teams
 
 ---
 
 ## Shipped
 
 ### Sindri — Claude Code plugin
-A bounded, target-driven optimization loop for Claude Code. Make a change, benchmark it, keep it if it's better, revert otherwise. One commit per kept experiment.
+- Bounded, target-driven optimization loops for code changes
+- Make a change → benchmark it → keep if better, revert otherwise
+- One commit per kept experiment; Git is the audit log
+- Built for Claude Code workflows
+
 → [Install & docs](https://github.com/4KMetrics/sindri)
 
 ### Time's Up — Chrome extension
-Stop doomscrolling with local-first site limits and focus guardrails. Per-site daily limits, category budgets, scheduled downtime. Zero data collection — settings stay local.
+- Per-site daily limits and category budgets (social, video, news, etc.)
+- Scheduled downtime windows and doomscroll detection
+- PIN protection for bypass actions
+- Zero data collection — settings stay local
+
 → [Install from the Chrome Web Store](https://chromewebstore.google.com/detail/times-up/lcdjcacbpieclkjfmbbjllmhpkhejcah)
 
 ---
@@ -19,17 +30,22 @@ Stop doomscrolling with local-first site limits and focus guardrails. Per-site d
 ## Writing
 
 ### Mindsparks
-Weekly essays that read the documents everyone else skims, surfacing system-design lessons hidden in plain sight.
+- Weekly essays on system-design lessons hidden in plain sight
+- Reads the documents everyone else skims
+- Focuses on architecture decisions, not surface features
+- Published Sunday evenings on Substack
+
 → [Read on Substack](https://mindsparks4km.substack.com/)
 
 ---
 
 ## Sites
 
-| | |
-|---|---|
-| **[4km.ai](https://4km.ai)** | Privacy-focused productivity apps |
-| **[4km.co](https://4km.co)** | Agentic DevOps, on your terms — we get to know your system, then deliver skills, tuned agents, and engineering partnership built around it |
+- **[4km.ai](https://4km.ai)** — privacy-focused productivity apps
+- **[4km.co](https://4km.co)** — agentic DevOps, on your terms:
+  - We get to know your system first
+  - Then deliver skills, tuned agents, and engineering partnership
+  - Built around how your team already works
 
 ---
 
