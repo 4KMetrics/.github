@@ -1,10 +1,5 @@
 # 4KM
 
-Two sides, one studio.
-
-- **4km.ai** — real-world, privacy-focused productivity tools
-- **4km.co** — agentic DevOps expertise for engineering teams
-
 ---
 
 ## Shipped
