@@ -20,6 +20,14 @@
 
 → [Install from the Chrome Web Store](https://chromewebstore.google.com/detail/times-up/lcdjcacbpieclkjfmbbjllmhpkhejcah)
 
+### StallCode — QR page for market stalls
+- One printable QR for a booth: payments, socials, and email in one scan
+- Vendors edit the page from their phone; nothing gets reprinted
+- Booth pages ship with no client JavaScript
+- Open source under AGPL-3.0
+
+→ [stallco.de](https://stallco.de) · [Source](https://github.com/4KMetrics/stallcode)
+
 ---
 
 ## Sites
