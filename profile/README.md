@@ -29,4 +29,4 @@
 
 ---
 
-<sub>4KM is operated by 4KM LLC (Colorado). Tools: <contact@4km.ai> · Consulting: <contact@4km.co>.</sub>
+<sub>4KM is operated by 4KM LLC (Colorado). <contact@4km.co>.</sub>
