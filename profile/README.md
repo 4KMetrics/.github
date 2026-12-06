@@ -22,25 +22,10 @@
 
 ---
 
-## Writing
-
-### Mindsparks
-- Weekly essays on system-design lessons hidden in plain sight
-- Reads the documents everyone else skims
-- Focuses on architecture decisions, not surface features
-- Published Sunday evenings on Substack
-
-→ [Read on Substack](https://mindsparks4km.substack.com/)
-
----
-
 ## Sites
 
-- **[4km.ai](https://4km.ai)** — privacy-focused productivity apps
-- **[4km.co](https://4km.co)** — agentic DevOps, on your terms:
-  - We get to know your system first
-  - Then deliver skills, tuned agents, and engineering partnership
-  - Built around how your team already works
+- **[4km.ai](https://4km.ai)**
+- **[4km.co](https://4km.co)**
 
 ---
 
